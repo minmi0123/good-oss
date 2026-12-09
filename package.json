@@ -3,10 +3,16 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "build": "node scripts/build.mjs",
     "build:sample": "node scripts/build.mjs --sample",
     "images": "node scripts/fetch-images.mjs",
     "preview": "node scripts/preview.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6"
   }
 }
