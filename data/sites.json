@@ -1,1 +1,106 @@
-{ "sites": [] }
+{
+  "sites": [
+    {
+      "id": "ui-pattern-atlas",
+      "name": "UI Pattern Atlas",
+      "kind": "web",
+      "summary": "UI 패턴 669개를 이름·생김새로 검색하고 데모와 React 코드를 바로 보는 사전.",
+      "pros": [
+        "「스크롤 헤더」 검색 결과 6건에 하이브리드 헤더(아래로 숨김·위로 표시) 포함. 정확한 패턴 이름 몰라도 찾아짐",
+        "패턴마다 동작하는 데모와 쓸 때·안 쓸 때·대안·접근성 항목 정리됨",
+        "코드 탭에서 컴포넌트 TSX 바로 복사 가능. 하이브리드 헤더 기준 59줄 확인"
+      ],
+      "cons": [
+        "코드 예시는 React·TypeScript·Tailwind CSS 기준. 다른 프레임워크에서는 옮겨 써야 함"
+      ],
+      "tags": ["UI 패턴 찾기", "React 컴포넌트 코드", "UX 법칙", "화면 설계 참고"],
+      "links": {
+        "site": "https://ui-pattern-atlas.pages.dev/",
+        "repo": "https://github.com/ydj515/ui-pattern-atlas",
+        "package": null
+      },
+      "author": { "github": "ydj515" },
+      "author_note": null,
+      "license": "MIT",
+      "stack": ["TypeScript", "React", "Tailwind CSS"],
+      "login_required": false,
+      "added": "2026-12-09",
+      "image": {
+        "type": "og",
+        "source_url": "https://ui-pattern-atlas.pages.dev/og-image.png",
+        "credit": "og:image"
+      },
+      "review": { "needed": false, "reason": null },
+      "source": { "channel": "show-gn", "url": "https://news.hada.io/topic?id=38052" }
+    },
+    {
+      "id": "search-visibility",
+      "name": "Search Visibility",
+      "kind": "web",
+      "summary": "URL 하나로 검색엔진·AI 검색 노출 준비 상태를 채점하는 SEO·GEO 점검 도구.",
+      "pros": [
+        "가입·API 키 없이 URL 입력만으로 100점 만점 점수와 PASS/WARN/FAIL 항목 표시. rust-lang.org 점검 결과 89점, WARN 5건",
+        "robots.txt 기준 검색·AI 검색·AI 학습·링크 미리보기 크롤러 30여 종 허용 여부를 한 표로 보여 줌",
+        "발견 항목을 고치는 AI 코딩 에이전트용 수정 프롬프트 자동 작성"
+      ],
+      "cons": [
+        "점검 요청이 개발자 Cloudflare Worker 경유. 점검 대상 URL이 외부 서버로 전송됨",
+        "웹 화면은 단일 URL 점검만 지원. 사이트 전체 크롤링은 npx CLI 필요"
+      ],
+      "tags": ["SEO 점검", "AI 검색 노출 점검", "robots.txt 확인", "메타 태그 점검"],
+      "links": {
+        "site": "https://search-visibility.js.org/?lang=ko",
+        "repo": "https://github.com/shaul1991/search-visibility",
+        "package": "https://www.npmjs.com/package/search-visibility"
+      },
+      "author": { "github": "shaul1991" },
+      "author_note": null,
+      "license": "MIT",
+      "stack": ["JavaScript", "Node.js"],
+      "login_required": false,
+      "added": "2026-12-09",
+      "image": {
+        "type": "og",
+        "source_url": "https://search-visibility.js.org/logo.png",
+        "credit": "og:image"
+      },
+      "review": { "needed": false, "reason": null },
+      "source": { "channel": "show-gn", "url": "https://news.hada.io/topic?id=38630" }
+    },
+    {
+      "id": "canvaslide",
+      "name": "CanvaSlide",
+      "kind": "web",
+      "summary": "무한 캔버스 위에서 확대·이동하며 발표하는 프레젠테이션 편집기. 웹·데스크톱 제공.",
+      "pros": [
+        "가입 없이 웹 편집기에서 예제 덱 바로 열림. 슬라이드 쇼에서 화살표 키로 프레임 간 줌 이동 확인",
+        "내보낸 HTML 예시(Northwind Launch Deck)는 외부 리소스 없는 128KB 단일 파일로 브라우저에서 열림",
+        "텍스트·도형·연결선·프레젠테이션 프레임·파일 가져오기·동영상 링크 도구를 한 편집기에서 제공"
+      ],
+      "cons": [
+        "링크 공유는 실험 기능. 생성 24시간 뒤 삭제, 최대 5 MiB",
+        "데스크톱 설치본은 macOS·Windows만 제공",
+        "예제 콘텐츠는 영어만 있음"
+      ],
+      "tags": ["프레젠테이션 만들기", "줌 발표", "다이어그램 그리기", "HTML 슬라이드 내보내기"],
+      "links": {
+        "site": "https://canvaslide.pages.dev/",
+        "repo": "https://github.com/hwantage/CanvaSlide",
+        "package": null
+      },
+      "author": { "github": "hwantage" },
+      "author_note": null,
+      "license": "MIT",
+      "stack": ["TypeScript", "React", "Tauri"],
+      "login_required": false,
+      "added": "2026-12-09",
+      "image": {
+        "type": "og",
+        "source_url": "https://hwantage.github.io/CanvaSlide/og.png",
+        "credit": "og:image"
+      },
+      "review": { "needed": false, "reason": null },
+      "source": { "channel": "show-gn", "url": "https://news.hada.io/topic?id=34220" }
+    }
+  ]
+}
