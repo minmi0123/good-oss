@@ -44,7 +44,7 @@ async function main() {
     const f = path.join(imagesDir, `${id}.webp`);
     return existsSync(f) && statSync(f).isFile();
   };
-  const html = renderPage({ sites, hasImage, builtAt: new Date().toISOString() });
+  const html = renderPage({ sites, hasImage, builtAt: new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10) });
   if (typeof html !== 'string' || !html.trim()) fail('renderPage 결과가 빈 문자열');
 
   // 3. dist 비우고 다시 만듦

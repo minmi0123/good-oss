@@ -64,3 +64,15 @@
 | `src/style.css`, `src/app.js` | 화면 스타일, 브라우저 안 검색·조건 (미리 그려진 카드를 숨기고 보이기) |
 | `scripts/build.mjs` | sites.json 읽고 검사 → render → `dist/` 에 index.html·style.css·app.js·images 복사 |
 | `scripts/fetch-images.mjs` | `image.source_url` 을 받아 줄여 `public/images/{id}.webp` 로 저장 |
+
+## 빌드 검사에서 추가로 막는 것 (`scripts/lib/validate.mjs`)
+
+- `links.repo` 는 github.com 주소만, 모든 URL 은 https
+- `tags` 1개 이상, `pros`·`cons`·`stack` 1~3개
+- cli·library 는 `login_required` = null
+- `image.type` = `"none"` 이면 `source_url` = null
+
+## 약속
+
+- `renderPage` 의 `builtAt` = 한국 시간 날짜 문자열 `YYYY-MM-DD`
+- 대표 이미지(`public/images/*.webp`)는 git 에 커밋함. 내리기 요청 시 sites.json 에서 지우고 `npm run images -- --prune` 후 커밋

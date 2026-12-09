@@ -213,6 +213,7 @@ export function renderPage({ sites = [], hasImage = () => false, builtAt = null 
 <title>${TITLE}</title>
 <meta name="description" content="${esc(DESCRIPTION)}">
 <link rel="canonical" href="${SITE_URL}">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="${TITLE}">
