@@ -16,7 +16,7 @@ const TOP_TAG_COUNT = 6;
 
 const KIND_LABEL = { web: '웹 서비스', cli: '설치형·CLI', library: '라이브러리' };
 // 큰 분류 = 하고 싶은 일 기준, 프로젝트당 하나 (12-10 결정). 순서 = 화면 칩 순서
-const CATEGORY_LABEL = { docs: '문서·파일', dev: '개발·디자인', ai: 'AI', learn: '공부', life: '생활·재미' };
+const CATEGORY_LABEL = { docs: '문서·파일', util: '유틸', video: '영상편집', dev: '개발·디자인', ai: 'AI', learn: '공부', life: '생활·재미' };
 
 const CRITERIA = [
   'GitHub 공개 저장소. 오픈소스 라이선스가 없으면 「소스 공개 · 라이선스 없음」으로 표시',
@@ -259,8 +259,9 @@ ${submitControl('top-submit')}
 
 <main class="wrap">
 <section class="hero">
+<p class="eyebrow">숨어있는 빛나는 레포를 찾아서...</p>
 <h1>수행하려는 작업으로 오픈소스 검색</h1>
-<p class="lead">직접 실행해 동작을 확인한 프로젝트만 수록함. 별 수 기준 정렬 없음.</p>
+<p class="lead"><strong>star 가 없지만 빛나는 프로젝트를 찾습니다.</strong><br>직접 실행해 동작을 확인한 프로젝트만 수록함. 별 수 기준 정렬 없음.</p>
 <form class="search" role="search" action="./" method="get" id="search-form">
 <label for="q" class="sr-only">수행하려는 작업</label>
 <input id="q" name="q" type="search" autocomplete="off" placeholder="예: PDF 병합, 실수령액 계산, HWP 변환" aria-keyshortcuts="/">

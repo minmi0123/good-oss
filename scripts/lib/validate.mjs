@@ -6,7 +6,7 @@ const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 const GITHUB_ID_RE = /^[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})$/;
 
 const KINDS = ['web', 'cli', 'library'];
-const CATEGORIES = ['docs', 'dev', 'ai', 'learn', 'life'];
+const CATEGORIES = ['docs', 'util', 'video', 'dev', 'ai', 'learn', 'life'];
 const IMAGE_TYPES = ['og', 'readme', 'none'];
 const CHANNELS = ['show-gn', 'github-search', 'submission', 'other'];
 
