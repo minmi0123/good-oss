@@ -29,3 +29,7 @@ npm run preview        # dist/ 로컬 확인
 ```
 
 데이터 형식은 [data/SCHEMA.md](data/SCHEMA.md). main 에 push 하면 GitHub Pages 로 배포됨.
+
+## 라이선스
+
+코드와 수록 데이터(`data/`)는 [MIT](LICENSE). 단 `public/images/` 의 대표 이미지는 제외 — 저작권은 각 프로젝트 소유자에게 있음.
