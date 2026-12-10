@@ -90,9 +90,11 @@ export function validateSites(data) {
     }
 
     // 문자열 필수
-    for (const k of ['name', 'summary', 'license']) {
+    for (const k of ['name', 'summary']) {
       if (has(s, k) && !isStr(s[k])) err(k, '빈 값 아닌 문자열이어야 함');
     }
+    // license = SPDX 문자열 또는 null(라이선스 없음 → 「소스 공개」)
+    if (has(s, 'license') && s.license !== null && !isStr(s.license)) err('license', 'SPDX 문자열 또는 null(라이선스 없음)이어야 함');
 
     if (has(s, 'kind') && !KINDS.includes(s.kind)) {
       err('kind', `${JSON.stringify(s.kind)} — ${KINDS.join(' | ')} 중 하나여야 함`);

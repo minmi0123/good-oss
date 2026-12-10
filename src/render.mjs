@@ -17,7 +17,7 @@ const TOP_TAG_COUNT = 6;
 const KIND_LABEL = { web: '웹 서비스', cli: '설치형·CLI', library: '라이브러리' };
 
 const CRITERIA = [
-  'GitHub 공개 저장소 + 오픈소스 라이선스',
+  'GitHub 공개 저장소. 오픈소스 라이선스가 없으면 「소스 공개 · 라이선스 없음」으로 표시',
   '종류별 실행 가능. 웹 서비스는 접속 가능, 설치형·CLI·라이브러리는 README 절차대로 설치·실행 가능',
   '명시한 기능의 실제 동작 확인',
   '해결하는 문제 하나가 첫 화면에서 식별 가능',
@@ -145,7 +145,11 @@ function renderCard(site, showImage) {
   const author = github
     ? `<a href="https://github.com/${encodeURIComponent(github)}" rel="noopener" target="_blank">@${esc(github)}</a>`
     : '';
-  const metaParts = [author, site.license ? esc(site.license) : '', stack.map(esc).join(', ')].filter(Boolean);
+  const licensed = typeof site.license === 'string' && site.license.trim() !== '';
+  const metaParts = [author, licensed ? esc(site.license) : '', stack.map(esc).join(', ')].filter(Boolean);
+  const noLicense = licensed
+    ? ''
+    : '<p class="no-license"><b>소스 공개 · 라이선스 없음</b> 소스 열람만 가능. 코드 재사용 불가</p>';
 
   const links = [
     siteUrl && `<a href="${esc(siteUrl)}" rel="noopener" target="_blank">사이트</a>`,
@@ -164,7 +168,7 @@ ${renderMedia(site, showImage, mainUrl)}
 <p class="summary">${esc(site.summary ?? '')}</p>
 ${tagList}
 <div class="judge">${renderList(pros, 'pros', '장점')}${renderList(cons, 'cons', '주의')}</div>
-${review}${note}
+${noLicense}${review}${note}
 <div class="card-meta"><span>${metaParts.join(' · ')}</span>${added ? `<time datetime="${esc(added)}">${esc(added)} 수록</time>` : ''}</div>
 ${links.length ? `<p class="card-links">${links.join('')}</p>` : ''}
 </div>
@@ -193,6 +197,7 @@ export function renderPage({ sites = [], hasImage = () => false, builtAt = null 
     name: s.name ?? s.id,
     kind: KIND_LABEL[s.kind] ? s.kind : 'web',
     login: typeof s.login_required === 'boolean' ? s.login_required : null,
+    oss: typeof s.license === 'string' && s.license.trim() !== '',
     summary: s.summary ?? '',
     tags: arr(s.tags),
     pros: arr(s.pros),
@@ -257,6 +262,7 @@ ${kindChips}
 </div>
 <span class="divider" aria-hidden="true"></span>
 <button type="button" class="chip" id="login-free" aria-pressed="false">로그인 불필요</button>
+<button type="button" class="chip" id="oss-only" aria-pressed="false">오픈소스 라이선스만</button>
 <label class="chip chip-select"><span class="sr-only">스택</span><select id="stack"><option value="">스택 전체</option>${stackOptions}</select></label>
 <p class="count" id="result-count" aria-live="polite">${list.length}건 · 수록일 순</p>
 </div>

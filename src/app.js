@@ -29,6 +29,7 @@
       hay: fields.map(squash).join('\u0001'),
       kind: s.kind,
       login: s.login,
+      oss: s.oss !== false,
       stack: (s.stack || []).map(norm),
     };
   });
@@ -39,10 +40,11 @@
   var emptyEl = document.getElementById('empty');
   var kindBtns = Array.prototype.slice.call(document.querySelectorAll('.chip[data-kind]'));
   var loginBtn = document.getElementById('login-free');
+  var ossBtn = document.getElementById('oss-only');
   var stackSel = document.getElementById('stack');
   var resetBtn = document.getElementById('reset');
 
-  var state = { kind: '', loginFree: false };
+  var state = { kind: '', loginFree: false, ossOnly: false };
 
   function matchText(hay, q) {
     var terms = norm(q).split(/\s+/).filter(Boolean);
@@ -65,6 +67,8 @@
         (state.kind === '' || s.kind === state.kind) &&
         // 로그인 불필요 = 로그인 필요(true)만 뺌. 설치형·라이브러리(null, 해당 없음)는 남김
         (!state.loginFree || s.login !== true) &&
+        // 오픈소스 라이선스만 = license null(소스 공개) 뺌
+        (!state.ossOnly || s.oss) &&
         (stack === '' || s.stack.indexOf(stack) !== -1) &&
         matchText(s.hay, q);
       card.hidden = !ok;
@@ -128,6 +132,14 @@
     });
   }
 
+  if (ossBtn) {
+    ossBtn.addEventListener('click', function () {
+      state.ossOnly = !state.ossOnly;
+      ossBtn.setAttribute('aria-pressed', String(state.ossOnly));
+      apply();
+    });
+  }
+
   if (stackSel) stackSel.addEventListener('change', apply);
 
   if (resetBtn) {
@@ -136,6 +148,8 @@
       setKind('');
       state.loginFree = false;
       if (loginBtn) loginBtn.setAttribute('aria-pressed', 'false');
+      state.ossOnly = false;
+      if (ossBtn) ossBtn.setAttribute('aria-pressed', 'false');
       if (stackSel) stackSel.value = '';
       apply();
       input.focus();

@@ -19,7 +19,7 @@
 | `links.package` | string \| null | O | npm·PyPI·crates 등 패키지 주소. 없으면 null |
 | `author.github` | string | O | 만든 사람 GitHub 아이디 (조직이면 조직 아이디) |
 | `author_note` | string \| null | O | 만든 사람 한마디 (신청서). 없으면 null |
-| `license` | string | O | SPDX 식별자 (`MIT`, `Apache-2.0` …) |
+| `license` | string \| null | O | SPDX 식별자 (`MIT`, `Apache-2.0` …). 라이선스 파일 없는 공개 저장소는 null → 화면에 「소스 공개 · 라이선스 없음」. OSI 아닌 라이선스(비상업 등)는 싣지 않음 |
 | `stack` | string[] | O | 주 언어·프레임워크 1~3개 |
 | `login_required` | boolean \| null | O | 로그인 필요 여부. cli·library 는 null (해당 없음) |
 | `added` | string | O | 수록일 `YYYY-MM-DD` |
