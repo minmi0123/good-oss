@@ -4,77 +4,186 @@
       "id": "pdf-stitch",
       "name": "pdf-stitch",
       "kind": "web",
+      "category": "docs",
       "summary": "브라우저 내 PDF 병합·분할. 서버 업로드 없음.",
-      "pros": ["pdf-lib 기반 클라이언트 처리. 네트워크 탭 확인 결과 파일 전송 0건"],
-      "cons": ["200MB 초과 파일에서 탭 메모리 부족으로 중단됨"],
-      "tags": ["PDF 병합", "PDF 분할", "오프라인"],
-      "links": { "site": "https://example.com", "repo": "https://github.com/example/pdf-stitch", "package": null },
-      "author": { "github": "example-dev" },
+      "pros": [
+        "pdf-lib 기반 클라이언트 처리. 네트워크 탭 확인 결과 파일 전송 0건"
+      ],
+      "cons": [
+        "200MB 초과 파일에서 탭 메모리 부족으로 중단됨"
+      ],
+      "tags": [
+        "PDF 병합",
+        "PDF 분할",
+        "오프라인"
+      ],
+      "links": {
+        "site": "https://example.com",
+        "repo": "https://github.com/example/pdf-stitch",
+        "package": null
+      },
+      "author": {
+        "github": "example-dev"
+      },
       "author_note": null,
       "license": "MIT",
-      "stack": ["TypeScript", "React"],
+      "stack": [
+        "TypeScript",
+        "React"
+      ],
       "login_required": false,
       "added": "2026-12-09",
-      "image": { "type": "og", "source_url": null, "credit": "og:image" },
-      "review": { "needed": false, "reason": null },
-      "source": { "channel": "other", "url": null }
+      "image": {
+        "type": "og",
+        "source_url": null,
+        "credit": "og:image"
+      },
+      "review": {
+        "needed": false,
+        "reason": null
+      },
+      "source": {
+        "channel": "other",
+        "url": null
+      }
     },
     {
       "id": "salary-net",
       "name": "salary-net",
       "kind": "web",
+      "category": "life",
       "summary": "연봉 입력 시 월 실수령액 산출. 4대보험·소득세 반영.",
-      "pros": ["공제 항목별 내역 표시", "계산식 소스 공개로 검증 가능"],
-      "cons": ["비과세 항목(식대 등) 입력 불가"],
-      "tags": ["급여 계산", "세금"],
-      "links": { "site": "https://example.com", "repo": "https://github.com/example/salary-net", "package": null },
-      "author": { "github": "sample-kim" },
+      "pros": [
+        "공제 항목별 내역 표시",
+        "계산식 소스 공개로 검증 가능"
+      ],
+      "cons": [
+        "비과세 항목(식대 등) 입력 불가"
+      ],
+      "tags": [
+        "급여 계산",
+        "세금"
+      ],
+      "links": {
+        "site": "https://example.com",
+        "repo": "https://github.com/example/salary-net",
+        "package": null
+      },
+      "author": {
+        "github": "sample-kim"
+      },
       "author_note": "직장인 실수령액 확인용으로 만듦.",
       "license": "Apache-2.0",
-      "stack": ["JavaScript"],
+      "stack": [
+        "JavaScript"
+      ],
       "login_required": false,
       "added": "2026-12-09",
-      "image": { "type": "og", "source_url": null, "credit": "og:image" },
-      "review": { "needed": true, "reason": "간이세액표 기준 연도 판단 보류" },
-      "source": { "channel": "other", "url": null }
+      "image": {
+        "type": "og",
+        "source_url": null,
+        "credit": "og:image"
+      },
+      "review": {
+        "needed": true,
+        "reason": "간이세액표 기준 연도 판단 보류"
+      },
+      "source": {
+        "channel": "other",
+        "url": null
+      }
     },
     {
       "id": "hwp-md",
       "name": "hwp-md",
       "kind": "cli",
+      "category": "docs",
       "summary": "HWP 문서를 Markdown으로 변환하는 CLI.",
-      "pros": ["단일 바이너리 배포", "병합 셀 포함 표 구조 보존 확인"],
-      "cons": ["수식 개체 누락"],
-      "tags": ["HWP 변환", "문서", "Markdown"],
-      "links": { "site": null, "repo": "https://github.com/example/hwp-md", "package": null },
-      "author": { "github": "demo-lee" },
+      "pros": [
+        "단일 바이너리 배포",
+        "병합 셀 포함 표 구조 보존 확인"
+      ],
+      "cons": [
+        "수식 개체 누락"
+      ],
+      "tags": [
+        "HWP 변환",
+        "문서",
+        "Markdown"
+      ],
+      "links": {
+        "site": null,
+        "repo": "https://github.com/example/hwp-md",
+        "package": null
+      },
+      "author": {
+        "github": "demo-lee"
+      },
       "author_note": null,
       "license": "MIT",
-      "stack": ["Rust"],
+      "stack": [
+        "Rust"
+      ],
       "login_required": null,
       "added": "2026-12-09",
-      "image": { "type": "readme", "source_url": null, "credit": "README 스크린샷 · MIT" },
-      "review": { "needed": false, "reason": null },
-      "source": { "channel": "other", "url": null }
+      "image": {
+        "type": "readme",
+        "source_url": null,
+        "credit": "README 스크린샷 · MIT"
+      },
+      "review": {
+        "needed": false,
+        "reason": null
+      },
+      "source": {
+        "channel": "other",
+        "url": null
+      }
     },
     {
       "id": "josa-pick",
       "name": "josa-pick",
       "kind": "library",
+      "category": "dev",
       "summary": "받침 유무에 따라 조사(을/를, 이/가) 자동 선택.",
-      "pros": ["의존성 0, 번들 2KB"],
-      "cons": ["영문 약어(API, SQL) 뒤 판정 오류 일부 존재"],
-      "tags": ["한국어 처리", "npm"],
-      "links": { "site": null, "repo": "https://github.com/example/josa-pick", "package": "https://www.npmjs.com/package/josa-pick" },
-      "author": { "github": "test-park" },
+      "pros": [
+        "의존성 0, 번들 2KB"
+      ],
+      "cons": [
+        "영문 약어(API, SQL) 뒤 판정 오류 일부 존재"
+      ],
+      "tags": [
+        "한국어 처리",
+        "npm"
+      ],
+      "links": {
+        "site": null,
+        "repo": "https://github.com/example/josa-pick",
+        "package": "https://www.npmjs.com/package/josa-pick"
+      },
+      "author": {
+        "github": "test-park"
+      },
       "author_note": null,
       "license": "MIT",
-      "stack": ["TypeScript"],
+      "stack": [
+        "TypeScript"
+      ],
       "login_required": null,
       "added": "2026-12-09",
-      "image": { "type": "none", "source_url": null, "credit": null },
-      "review": { "needed": false, "reason": null },
-      "source": { "channel": "other", "url": null }
+      "image": {
+        "type": "none",
+        "source_url": null,
+        "credit": null
+      },
+      "review": {
+        "needed": false,
+        "reason": null
+      },
+      "source": {
+        "channel": "other",
+        "url": null
+      }
     }
   ]
 }

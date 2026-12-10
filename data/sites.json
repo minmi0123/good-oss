@@ -4,6 +4,7 @@
       "id": "ui-pattern-atlas",
       "name": "UI Pattern Atlas",
       "kind": "web",
+      "category": "dev",
       "summary": "UI 패턴 669개를 이름·생김새로 검색하고 데모와 React 코드를 바로 보는 사전.",
       "pros": [
         "「스크롤 헤더」 검색 결과 6건에 하이브리드 헤더(아래로 숨김·위로 표시) 포함. 정확한 패턴 이름 몰라도 찾아짐",
@@ -54,6 +55,7 @@
       "id": "search-visibility",
       "name": "Search Visibility",
       "kind": "web",
+      "category": "dev",
       "summary": "URL 하나로 검색엔진·AI 검색 노출 준비 상태를 채점하는 SEO·GEO 점검 도구.",
       "pros": [
         "가입·API 키 없이 URL 입력만으로 100점 만점 점수와 PASS/WARN/FAIL 항목 표시. rust-lang.org 점검 결과 89점, WARN 5건",
@@ -104,6 +106,7 @@
       "id": "canvaslide",
       "name": "CanvaSlide",
       "kind": "web",
+      "category": "docs",
       "summary": "무한 캔버스 위에서 확대·이동하며 발표하는 프레젠테이션 편집기. 웹·데스크톱 제공.",
       "pros": [
         "가입 없이 웹 편집기에서 예제 덱 바로 열림. 슬라이드 쇼에서 화살표 키로 프레임 간 줌 이동 확인",
@@ -156,6 +159,7 @@
       "id": "slimkachi",
       "name": "슬림까치 SlimKachi",
       "kind": "web",
+      "category": "docs",
       "summary": "사진·PDF·한글·오피스 문서 용량을 브라우저 안에서 줄이는 도구. 서버 업로드 없음.",
       "pros": [
         "PNG 스크린샷(929×917) 62KB → 45KB(−26%). 해상도 그대로, 무손실 최적화로 처리됨",
@@ -206,6 +210,7 @@
       "id": "code-court",
       "name": "코드 법정",
       "kind": "web",
+      "category": "learn",
       "summary": "Java·Python 함정을 증언 속 모순과 실행 결과로 반박하며 익히는 법정 게임형 학습 사이트.",
       "pros": [
         "Java 6챕터·Python 3챕터 구성. 1화 「평균 2.0 사건」을 증거 제시 → 고치는 방법 고르기까지 끝까지 진행함",
@@ -256,6 +261,7 @@
       "id": "ai-hardware-fit",
       "name": "AI Hardware Fit",
       "kind": "web",
+      "category": "ai",
       "summary": "GPU를 고르면 실행 가능한 AI 모델·권장 양자화·예상 속도를 계산하는 적합성 계산기.",
       "pros": [
         "RTX 3060 12GB 선택 시 가용 VRAM 10GB 기준 85개 모델 실행 가능, 추천 3개(VRAM·예상 tok/s) 표시",
@@ -305,6 +311,7 @@
       "id": "codemaru",
       "name": "codemaru",
       "kind": "web",
+      "category": "dev",
       "summary": "GitHub·백준·LeetCode 활동을 티어 카드 SVG로 만들어 프로필 README에 붙이게 해 주는 도구.",
       "pros": [
         "GitHub 아이디만 넣으면 카드 미리보기와 Markdown·HTML·GitHub Action 코드가 바로 나옴",
@@ -354,6 +361,7 @@
       "id": "ai-cli-commands",
       "name": "ai-cli-commands",
       "kind": "web",
+      "category": "ai",
       "summary": "Claude Code·Codex·Antigravity·Copilot CLI 명령어와 인기 스킬·플러그인을 한국어로 정리한 목록.",
       "pros": [
         "CLI 4종 명령어(Claude Code 126·Codex 62·Antigravity 69·Copilot 118개)를 한국어 한 줄 설명과 함께 탭으로 나눔",
@@ -402,6 +410,7 @@
       "id": "living-price",
       "name": "생필품 실제 가격 추이",
       "kind": "web",
+      "category": "life",
       "summary": "참가격 공공데이터로 생필품 매장별·유통채널별 실제 판매가 차이와 추이를 보여 주는 사이트.",
       "pros": [
         "백설 소면(900g): 269개 매장, 대형마트 평균 3,480원·동네 슈퍼 4,100원(약 18% 비쌈)까지 한 화면 표시",
@@ -451,6 +460,7 @@
       "id": "mirago",
       "name": "Mirago",
       "kind": "web",
+      "category": "life",
       "summary": "YouTube에 흩어진 AI 드라마를 작품·회차 순서로 모아 YouTube 공식 플레이어로 보여 주는 뷰어.",
       "pros": [
         "작품 화면에서 시리즈별 회차 목록·첫화부터/최신화부터 정렬·몰아보기 제공(「굿티처」 76편 확인)",

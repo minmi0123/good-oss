@@ -10,6 +10,7 @@
 | `id` | string | O | 소문자·숫자·`-`, 전체에서 고유. 이미지 파일 이름 `public/images/{id}.webp` 에도 사용 |
 | `name` | string | O | 표시 이름 (보통 저장소 이름) |
 | `kind` | `"web"` \| `"cli"` \| `"library"` | O | 웹 서비스 / 설치형·CLI / 라이브러리 |
+| `category` | `"docs"` \| `"dev"` \| `"ai"` \| `"learn"` \| `"life"` | O | 큰 분류 하나 (하고 싶은 일 기준): 문서·파일 / 개발·디자인 / AI / 공부 / 생활·재미. 걸치는 부분은 tags 로 |
 | `summary` | string | O | 한 줄 소개. 개조식 문어체(`~함·~임`), 60자 안팎 |
 | `pros` | string[] | O | 장점 1~3개. 실제 실행으로 확인한 것만 |
 | `cons` | string[] | O | 주의 1~3개 (화면 표기 「주의」). 실제 실행으로 확인한 것만 |
@@ -38,6 +39,7 @@
   "id": "pdf-stitch",
   "name": "pdf-stitch",
   "kind": "web",
+  "category": "docs",
   "summary": "브라우저 내 PDF 병합·분할. 서버 업로드 없음.",
   "pros": ["pdf-lib 기반 클라이언트 처리. 네트워크 탭 확인 결과 파일 전송 0건"],
   "cons": ["200MB 초과 파일에서 탭 메모리 부족으로 중단됨"],

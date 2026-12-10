@@ -6,12 +6,13 @@ const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 const GITHUB_ID_RE = /^[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})$/;
 
 const KINDS = ['web', 'cli', 'library'];
+const CATEGORIES = ['docs', 'dev', 'ai', 'learn', 'life'];
 const IMAGE_TYPES = ['og', 'readme', 'none'];
 const CHANNELS = ['show-gn', 'github-search', 'submission', 'other'];
 
 const ITEM_KEYS = [
   'id', 'name', 'kind', 'summary', 'pros', 'cons', 'tags', 'links', 'author',
-  'author_note', 'license', 'stack', 'login_required', 'added', 'image', 'review', 'source',
+  'category', 'author_note', 'license', 'stack', 'login_required', 'added', 'image', 'review', 'source',
 ];
 const SUB_KEYS = {
   links: ['site', 'repo', 'package'],
@@ -95,6 +96,10 @@ export function validateSites(data) {
     }
     // license = SPDX 문자열 또는 null(라이선스 없음 → 「소스 공개」)
     if (has(s, 'license') && s.license !== null && !isStr(s.license)) err('license', 'SPDX 문자열 또는 null(라이선스 없음)이어야 함');
+
+    if (has(s, 'category') && !CATEGORIES.includes(s.category)) {
+      err('category', `${JSON.stringify(s.category)} — ${CATEGORIES.join(' | ')} 중 하나여야 함`);
+    }
 
     if (has(s, 'kind') && !KINDS.includes(s.kind)) {
       err('kind', `${JSON.stringify(s.kind)} — ${KINDS.join(' | ')} 중 하나여야 함`);

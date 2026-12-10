@@ -15,6 +15,8 @@ const DESCRIPTION = '직접 실행해 동작을 확인한 오픈소스만 모은
 const TOP_TAG_COUNT = 6;
 
 const KIND_LABEL = { web: '웹 서비스', cli: '설치형·CLI', library: '라이브러리' };
+// 큰 분류 = 하고 싶은 일 기준, 프로젝트당 하나 (12-10 결정). 순서 = 화면 칩 순서
+const CATEGORY_LABEL = { docs: '문서·파일', dev: '개발·디자인', ai: 'AI', learn: '공부', life: '생활·재미' };
 
 const CRITERIA = [
   'GitHub 공개 저장소. 오픈소스 라이선스가 없으면 「소스 공개 · 라이선스 없음」으로 표시',
@@ -161,7 +163,7 @@ function renderCard(site, showImage) {
     ? `<ul class="tags" aria-label="할 수 있는 일">${tags.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>`
     : '';
 
-  return `<article class="card" id="site-${esc(site.id)}" data-id="${esc(site.id)}" data-kind="${esc(kind)}" data-login="${login === null ? 'na' : String(login)}" data-stack="${esc(stack.join('|'))}" data-added="${esc(added)}">
+  return `<article class="card" id="site-${esc(site.id)}" data-id="${esc(site.id)}" data-kind="${esc(kind)}" data-category="${esc(site.category ?? '')}" data-login="${login === null ? 'na' : String(login)}" data-stack="${esc(stack.join('|'))}" data-added="${esc(added)}">
 ${renderMedia(site, showImage, mainUrl)}
 <div class="card-body">
 <div class="card-head"><h3>${title}</h3><span class="card-type">${esc(typeText)}</span></div>
@@ -196,6 +198,7 @@ export function renderPage({ sites = [], hasImage = () => false, builtAt = null 
     id: s.id,
     name: s.name ?? s.id,
     kind: KIND_LABEL[s.kind] ? s.kind : 'web',
+    category: CATEGORY_LABEL[s.category] ? s.category : '',
     login: typeof s.login_required === 'boolean' ? s.login_required : null,
     oss: typeof s.license === 'string' && s.license.trim() !== '',
     summary: s.summary ?? '',
@@ -210,9 +213,19 @@ export function renderPage({ sites = [], hasImage = () => false, builtAt = null 
     .map((t) => `<button type="button" class="tag-chip" data-q="${esc(t)}">${esc(t)}</button>`)
     .join('\n');
 
-  const kindChips = [['', '전체'], ...Object.entries(KIND_LABEL)]
+  const kindChips = [['', '모든 종류'], ...Object.entries(KIND_LABEL)]
     .map(([v, label]) => `<button type="button" class="chip" data-kind="${v}" aria-pressed="${v === '' ? 'true' : 'false'}">${label}</button>`)
     .join('\n');
+
+  // 분류 칩: 프로젝트가 있는 분류만, 개수 같이 표시
+  const catCount = new Map();
+  for (const s of list) if (CATEGORY_LABEL[s.category]) catCount.set(s.category, (catCount.get(s.category) ?? 0) + 1);
+  const categoryChips = [
+    `<button type="button" class="chip" data-category="" aria-pressed="true">전체 <span class="chip-n">${list.length}</span></button>`,
+    ...Object.entries(CATEGORY_LABEL)
+      .filter(([v]) => catCount.has(v))
+      .map(([v, label]) => `<button type="button" class="chip" data-category="${v}" aria-pressed="false">${label} <span class="chip-n">${catCount.get(v)}</span></button>`),
+  ].join('\n');
 
   const stackOptions = stacks.map((s) => `<option value="${esc(s)}">${esc(s)}</option>`).join('');
 
@@ -255,6 +268,10 @@ ${submitControl('top-submit')}
 </form>
 ${topTags.length ? `<div class="tag-chips" role="group" aria-label="자주 찾는 작업">\n${tagChips}\n</div>` : ''}
 </section>
+
+<div class="chip-row categories" role="group" aria-label="분류">
+${categoryChips}
+</div>
 
 <div class="filters" role="group" aria-label="검색 조건">
 <div class="chip-row" role="group" aria-label="종류">

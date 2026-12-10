@@ -28,6 +28,7 @@
     index[s.id] = {
       hay: fields.map(squash).join('\u0001'),
       kind: s.kind,
+      category: s.category || '',
       login: s.login,
       oss: s.oss !== false,
       stack: (s.stack || []).map(norm),
@@ -39,12 +40,13 @@
   var countEl = document.getElementById('result-count');
   var emptyEl = document.getElementById('empty');
   var kindBtns = Array.prototype.slice.call(document.querySelectorAll('.chip[data-kind]'));
+  var catBtns = Array.prototype.slice.call(document.querySelectorAll('.chip[data-category]'));
   var loginBtn = document.getElementById('login-free');
   var ossBtn = document.getElementById('oss-only');
   var stackSel = document.getElementById('stack');
   var resetBtn = document.getElementById('reset');
 
-  var state = { kind: '', loginFree: false, ossOnly: false };
+  var state = { category: '', kind: '', loginFree: false, ossOnly: false };
 
   function matchText(hay, q) {
     var terms = norm(q).split(/\s+/).filter(Boolean);
@@ -64,6 +66,7 @@
       var s = index[card.getAttribute('data-id')];
       var ok =
         !!s &&
+        (state.category === '' || s.category === state.category) &&
         (state.kind === '' || s.kind === state.kind) &&
         // 로그인 불필요 = 로그인 필요(true)만 뺌. 설치형·라이브러리(null, 해당 없음)는 남김
         (!state.loginFree || s.login !== true) &&
@@ -87,6 +90,13 @@
     if (v) url.searchParams.set('q', v);
     else url.searchParams.delete('q');
     if (url.href !== location.href) history.replaceState(null, '', url.href);
+  }
+
+  function setCategory(cat) {
+    state.category = cat;
+    catBtns.forEach(function (b) {
+      b.setAttribute('aria-pressed', String(b.getAttribute('data-category') === cat));
+    });
   }
 
   function setKind(kind) {
@@ -113,6 +123,13 @@
   Array.prototype.forEach.call(document.querySelectorAll('.tag-chip[data-q]'), function (b) {
     b.addEventListener('click', function () {
       input.value = b.getAttribute('data-q');
+      apply();
+    });
+  });
+
+  catBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      setCategory(b.getAttribute('data-category'));
       apply();
     });
   });
@@ -146,6 +163,7 @@
     resetBtn.addEventListener('click', function () {
       input.value = '';
       setKind('');
+      setCategory('');
       state.loginFree = false;
       if (loginBtn) loginBtn.setAttribute('aria-pressed', 'false');
       state.ossOnly = false;
