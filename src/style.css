@@ -211,3 +211,7 @@ h1 { margin: 0 0 8px; font-size: clamp(26px, 5vw, 34px); line-height: 1.3; font-
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+.media-link { display: block; text-decoration: none; }
+.media-link .media img { transition: transform .2s ease; }
+.media-link:hover .media img { transform: scale(1.03); }

@@ -96,13 +96,19 @@ function loginText(login) {
   return null;
 }
 
-function renderMedia(site, showImage) {
+function renderMedia(site, showImage, url) {
   const name = site.name ?? site.id;
+  let media;
   if (showImage) {
     const credit = site.image?.credit ? `<span class="media-credit">${esc(site.image.credit)}</span>` : '';
-    return `<div class="media"><img src="images/${encodeURIComponent(site.id)}.webp" loading="lazy" decoding="async" width="1200" height="630" alt="${esc(name)} 대표 이미지">${credit}</div>`;
+    media = `<div class="media"><img src="images/${encodeURIComponent(site.id)}.webp" loading="lazy" decoding="async" width="1200" height="630" alt="${esc(name)} 대표 이미지">${credit}</div>`;
+  } else {
+    media = `<div class="media media-text" aria-hidden="true"><span>${esc(name)}</span></div>`;
   }
-  return `<div class="media media-text" aria-hidden="true"><span>${esc(name)}</span></div>`;
+  // 이미지 클릭 = 사이트(없으면 저장소). 제목 링크와 같은 곳이라 키보드·스크린리더에선 건너뜀
+  return url
+    ? `<a class="media-link" href="${esc(url)}" rel="noopener" target="_blank" tabindex="-1" aria-hidden="true">${media}</a>`
+    : media;
 }
 
 function renderList(items, cls, label) {
@@ -152,7 +158,7 @@ function renderCard(site, showImage) {
     : '';
 
   return `<article class="card" id="site-${esc(site.id)}" data-id="${esc(site.id)}" data-kind="${esc(kind)}" data-login="${login === null ? 'na' : String(login)}" data-stack="${esc(stack.join('|'))}" data-added="${esc(added)}">
-${renderMedia(site, showImage)}
+${renderMedia(site, showImage, mainUrl)}
 <div class="card-body">
 <div class="card-head"><h3>${title}</h3><span class="card-type">${esc(typeText)}</span></div>
 <p class="summary">${esc(site.summary ?? '')}</p>
