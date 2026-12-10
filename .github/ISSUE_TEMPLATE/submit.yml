@@ -1,0 +1,51 @@
+name: 프로젝트 등록 신청
+description: 직접 만든 오픈소스 프로젝트의 수록을 신청함
+title: "[등록 신청] "
+labels: ["검토 중"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        수록 기준(전 항목 충족 시 수록): GitHub 공개 저장소 / 종류별 실행 가능 / 명시한 기능의 실제 동작 / 해결하는 문제가 첫 화면에서 식별 가능 / 과도한 개인정보 요구 없음.
+        오픈소스 라이선스가 없으면 「소스 공개 · 라이선스 없음」으로 표시함. 검토 후 라벨로 결과 안내(실림 / 안 실림).
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub 저장소 주소
+      placeholder: https://github.com/아이디/저장소
+    validations:
+      required: true
+  - type: input
+    id: site
+    attributes:
+      label: 바로 쓰는 주소 (웹 서비스면)
+      placeholder: https://
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 종류
+      options:
+        - 웹 서비스
+        - 설치형·CLI
+        - 라이브러리
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 무엇을 하는 프로젝트인지
+      description: 해결하는 문제 한두 줄
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: 만든 사람 한마디 (선택)
+      description: 카드에 그대로 실림
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 확인
+      options:
+        - label: 본인이 만들었거나 관리하는 프로젝트임
+          required: true

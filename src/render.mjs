@@ -5,7 +5,7 @@
 // - 경로는 상대 경로만 (사이트가 minlabnote.com/good-oss/ 아래에 놓임)
 
 /** 등록 신청 창구 주소. null 이면 「신청 창구 준비 중」 표시 */
-export const SUBMIT_URL = null;
+export const SUBMIT_URL = 'https://github.com/minmi0123/good-oss/issues/new?template=submit.yml';
 
 const SITE_URL = 'https://minlabnote.com/good-oss/';
 const OPERATOR_URL = 'https://minlabnote.com/';
