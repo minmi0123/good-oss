@@ -159,7 +159,7 @@
       "id": "slimkachi",
       "name": "슬림까치 SlimKachi",
       "kind": "web",
-      "category": "docs",
+      "category": "util",
       "summary": "사진·PDF·한글·오피스 문서 용량을 브라우저 안에서 줄이는 도구. 서버 업로드 없음.",
       "pros": [
         "PNG 스크린샷(929×917) 62KB → 45KB(−26%). 해상도 그대로, 무손실 최적화로 처리됨",
