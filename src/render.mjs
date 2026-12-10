@@ -157,7 +157,7 @@ ${renderMedia(site, showImage)}
 <div class="card-head"><h3>${title}</h3><span class="card-type">${esc(typeText)}</span></div>
 <p class="summary">${esc(site.summary ?? '')}</p>
 ${tagList}
-<div class="judge">${renderList(pros, 'pros', '장점')}${renderList(cons, 'cons', '한계')}</div>
+<div class="judge">${renderList(pros, 'pros', '장점')}${renderList(cons, 'cons', '주의')}</div>
 ${review}${note}
 <div class="card-meta"><span>${metaParts.join(' · ')}</span>${added ? `<time datetime="${esc(added)}">${esc(added)} 수록</time>` : ''}</div>
 ${links.length ? `<p class="card-links">${links.join('')}</p>` : ''}

@@ -21,7 +21,7 @@
     return norm(s).replace(/\s+/g, '');
   }
 
-  // 검색 대상 = 이름·한 줄 소개·태그·장점·한계·스택. 필드끼리는 \u0001 로 끊어 필드를 넘는 일치 방지
+  // 검색 대상 = 이름·한 줄 소개·태그·장점·주의·스택. 필드끼리는 \u0001 로 끊어 필드를 넘는 일치 방지
   var index = {};
   sites.forEach(function (s) {
     var fields = [s.name, s.summary].concat(s.tags || [], s.pros || [], s.cons || [], s.stack || []);

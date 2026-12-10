@@ -12,7 +12,7 @@
 | `kind` | `"web"` \| `"cli"` \| `"library"` | O | 웹 서비스 / 설치형·CLI / 라이브러리 |
 | `summary` | string | O | 한 줄 소개. 개조식 문어체(`~함·~임`), 60자 안팎 |
 | `pros` | string[] | O | 장점 1~3개. 실제 실행으로 확인한 것만 |
-| `cons` | string[] | O | 한계 1~3개. 실제 실행으로 확인한 것만 |
+| `cons` | string[] | O | 주의 1~3개 (화면 표기 「주의」). 실제 실행으로 확인한 것만 |
 | `tags` | string[] | O | 할 수 있는 일 (한글, 검색용). 예: `"PDF 병합"` |
 | `links.site` | string \| null | O | 바로 쓰는 주소. 없으면 null |
 | `links.repo` | string | O | GitHub 저장소 주소 |
