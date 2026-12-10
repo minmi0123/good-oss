@@ -67,6 +67,7 @@ button, input, select { font: inherit; color: inherit; }
 
 /* ---------- 검색 ---------- */
 .hero { text-align: center; padding-top: 48px; }
+.hero h1 { margin-bottom: 28px; }
 h1 { margin: 0 0 8px; font-size: clamp(26px, 5vw, 34px); line-height: 1.3; font-weight: 800; letter-spacing: -.02em; }
 .lead { margin: 0 auto 28px; color: var(--ink-3); max-width: 560px; }
 
@@ -223,5 +224,5 @@ h1 { margin: 0 0 8px; font-size: clamp(26px, 5vw, 34px); line-height: 1.3; font-
 .categories + .filters { margin-top: 12px; }
 .chip-n { margin-left: 2px; font-weight: 400; opacity: .7; }
 
-.eyebrow { margin: 0 0 6px; font-size: 14px; font-weight: 700; color: var(--accent-deep); letter-spacing: .02em; }
+.eyebrow { margin: 0 0 8px; font-size: 14px; font-weight: 700; color: var(--accent-deep); letter-spacing: .02em; }
 .lead strong { display: inline-block; margin-bottom: 4px; color: var(--ink); font-weight: 700; font-size: 16px; }
