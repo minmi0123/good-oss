@@ -13,16 +13,27 @@
       "cons": [
         "코드 예시는 React·TypeScript·Tailwind CSS 기준. 다른 프레임워크에서는 옮겨 써야 함"
       ],
-      "tags": ["UI 패턴 찾기", "React 컴포넌트 코드", "UX 법칙", "화면 설계 참고"],
+      "tags": [
+        "UI 패턴 찾기",
+        "React 컴포넌트 코드",
+        "UX 법칙",
+        "화면 설계 참고"
+      ],
       "links": {
         "site": "https://ui-pattern-atlas.pages.dev/",
         "repo": "https://github.com/ydj515/ui-pattern-atlas",
         "package": null
       },
-      "author": { "github": "ydj515" },
+      "author": {
+        "github": "ydj515"
+      },
       "author_note": null,
       "license": "MIT",
-      "stack": ["TypeScript", "React", "Tailwind CSS"],
+      "stack": [
+        "TypeScript",
+        "React",
+        "Tailwind CSS"
+      ],
       "login_required": false,
       "added": "2026-12-09",
       "image": {
@@ -30,8 +41,14 @@
         "source_url": "https://ui-pattern-atlas.pages.dev/og-image.png",
         "credit": "og:image"
       },
-      "review": { "needed": false, "reason": null },
-      "source": { "channel": "show-gn", "url": "https://news.hada.io/topic?id=38052" }
+      "review": {
+        "needed": false,
+        "reason": null
+      },
+      "source": {
+        "channel": "show-gn",
+        "url": "https://news.hada.io/topic?id=38052"
+      }
     },
     {
       "id": "search-visibility",
@@ -47,16 +64,26 @@
         "점검 요청이 개발자 Cloudflare Worker 경유. 점검 대상 URL이 외부 서버로 전송됨",
         "웹 화면은 단일 URL 점검만 지원. 사이트 전체 크롤링은 npx CLI 필요"
       ],
-      "tags": ["SEO 점검", "AI 검색 노출 점검", "robots.txt 확인", "메타 태그 점검"],
+      "tags": [
+        "SEO 점검",
+        "AI 검색 노출 점검",
+        "robots.txt 확인",
+        "메타 태그 점검"
+      ],
       "links": {
         "site": "https://search-visibility.js.org/?lang=ko",
         "repo": "https://github.com/shaul1991/search-visibility",
         "package": "https://www.npmjs.com/package/search-visibility"
       },
-      "author": { "github": "shaul1991" },
+      "author": {
+        "github": "shaul1991"
+      },
       "author_note": null,
       "license": "MIT",
-      "stack": ["JavaScript", "Node.js"],
+      "stack": [
+        "JavaScript",
+        "Node.js"
+      ],
       "login_required": false,
       "added": "2026-12-09",
       "image": {
@@ -64,8 +91,14 @@
         "source_url": "https://search-visibility.js.org/logo.png",
         "credit": "og:image"
       },
-      "review": { "needed": false, "reason": null },
-      "source": { "channel": "show-gn", "url": "https://news.hada.io/topic?id=38630" }
+      "review": {
+        "needed": false,
+        "reason": null
+      },
+      "source": {
+        "channel": "show-gn",
+        "url": "https://news.hada.io/topic?id=38630"
+      }
     },
     {
       "id": "canvaslide",
@@ -82,16 +115,27 @@
         "데스크톱 설치본은 macOS·Windows만 제공",
         "예제 콘텐츠는 영어만 있음"
       ],
-      "tags": ["프레젠테이션 만들기", "줌 발표", "다이어그램 그리기", "HTML 슬라이드 내보내기"],
+      "tags": [
+        "프레젠테이션 만들기",
+        "줌 발표",
+        "다이어그램 그리기",
+        "HTML 슬라이드 내보내기"
+      ],
       "links": {
         "site": "https://canvaslide.pages.dev/",
         "repo": "https://github.com/hwantage/CanvaSlide",
         "package": null
       },
-      "author": { "github": "hwantage" },
+      "author": {
+        "github": "hwantage"
+      },
       "author_note": null,
       "license": "MIT",
-      "stack": ["TypeScript", "React", "Tauri"],
+      "stack": [
+        "TypeScript",
+        "React",
+        "Tauri"
+      ],
       "login_required": false,
       "added": "2026-12-09",
       "image": {
@@ -99,8 +143,358 @@
         "source_url": "https://hwantage.github.io/CanvaSlide/og.png",
         "credit": "og:image"
       },
-      "review": { "needed": false, "reason": null },
-      "source": { "channel": "show-gn", "url": "https://news.hada.io/topic?id=34220" }
+      "review": {
+        "needed": false,
+        "reason": null
+      },
+      "source": {
+        "channel": "show-gn",
+        "url": "https://news.hada.io/topic?id=34220"
+      }
+    },
+    {
+      "id": "slimkachi",
+      "name": "슬림까치 SlimKachi",
+      "kind": "web",
+      "summary": "사진·PDF·한글·오피스 문서 용량을 브라우저 안에서 줄이는 도구. 서버 업로드 없음.",
+      "pros": [
+        "PNG 스크린샷(929×917) 62KB → 45KB(−26%). 해상도 그대로, 무손실 최적화로 처리됨",
+        "처리 중 네트워크 요청은 압축 모듈(wasm) 내려받기·광고·통계뿐. 파일 전송 요청 없음",
+        "원본·결과 해상도·형식·용량 비교 표와 ZIP 일괄 내보내기 제공"
+      ],
+      "cons": [
+        "광고(Google AdSense) 포함",
+        "기본 한도 30개·300MB. 메모리 8GB 이상 PC에서만 50개·500MB까지 늘어남(화면 안내 기준)"
+      ],
+      "tags": [
+        "이미지 용량 줄이기",
+        "PDF 용량 줄이기",
+        "한글 파일 용량 줄이기",
+        "이미지 형식 변환"
+      ],
+      "links": {
+        "site": "https://slimkachi.pages.dev/",
+        "repo": "https://github.com/CHongDO/slimkachi",
+        "package": null
+      },
+      "author": {
+        "github": "CHongDO"
+      },
+      "author_note": null,
+      "license": null,
+      "stack": [
+        "JavaScript",
+        "WebAssembly"
+      ],
+      "login_required": false,
+      "added": "2026-12-10",
+      "image": {
+        "type": "og",
+        "source_url": "https://slimkachi.pages.dev/assets/og-image.png",
+        "credit": "og:image"
+      },
+      "review": {
+        "needed": false,
+        "reason": null
+      },
+      "source": {
+        "channel": "show-gn",
+        "url": "https://news.hada.io/topic?id=37836"
+      }
+    },
+    {
+      "id": "code-court",
+      "name": "코드 법정",
+      "kind": "web",
+      "summary": "Java·Python 함정을 증언 속 모순과 실행 결과로 반박하며 익히는 법정 게임형 학습 사이트.",
+      "pros": [
+        "Java 6챕터·Python 3챕터 구성. 1화 「평균 2.0 사건」을 증거 제시 → 고치는 방법 고르기까지 끝까지 진행함",
+        "증언 한 줄씩 넘기기·추궁하기·증거 제시로 진행. 사건이 끝나면 핵심 정리(정수 나눗셈 규칙) 표시",
+        "가입 없음. 진행 상황은 기기 안에만 저장"
+      ],
+      "cons": [
+        "음악·효과음이 기본으로 켜져 있음(오른쪽 위에서 끔)",
+        "기기 안 저장이라 다른 기기와 진행 상황 공유 안 됨"
+      ],
+      "tags": [
+        "Java 함정 공부",
+        "Python 함정 공부",
+        "코딩 퀴즈",
+        "개발 학습 게임"
+      ],
+      "links": {
+        "site": "https://mal-mi-jal.github.io/code-court-app/",
+        "repo": "https://github.com/Mal-Mi-Jal/code-court-app",
+        "package": null
+      },
+      "author": {
+        "github": "Mal-Mi-Jal"
+      },
+      "author_note": null,
+      "license": null,
+      "stack": [
+        "JavaScript",
+        "PWA"
+      ],
+      "login_required": false,
+      "added": "2026-12-10",
+      "image": {
+        "type": "none",
+        "source_url": null,
+        "credit": null
+      },
+      "review": {
+        "needed": false,
+        "reason": null
+      },
+      "source": {
+        "channel": "show-gn",
+        "url": "https://news.hada.io/topic?id=37475"
+      }
+    },
+    {
+      "id": "ai-hardware-fit",
+      "name": "AI Hardware Fit",
+      "kind": "web",
+      "summary": "GPU를 고르면 실행 가능한 AI 모델·권장 양자화·예상 속도를 계산하는 적합성 계산기.",
+      "pros": [
+        "RTX 3060 12GB 선택 시 가용 VRAM 10GB 기준 85개 모델 실행 가능, 추천 3개(VRAM·예상 tok/s) 표시",
+        "GPU 160종·AI 모델 357종 프리셋. 목록에 없으면 VRAM 등 사양 직접 입력 가능",
+        "추천마다 상세 계산·실행 명령어 복사 제공"
+      ],
+      "cons": [
+        "속도는 대부분 계산 추정치(±32% 범위 표기). 실측 자료는 GPU별로 적음(RTX 3060은 4건)",
+        "기능이 많아 처음 화면 이후 고급 설정 항목이 많음"
+      ],
+      "tags": [
+        "GPU 모델 적합성 계산",
+        "로컬 LLM 고르기",
+        "VRAM 계산",
+        "AI 서버 견적"
+      ],
+      "links": {
+        "site": "https://jaeseok614.github.io/ai-hardware-fit/",
+        "repo": "https://github.com/jaeseok614/ai-hardware-fit",
+        "package": null
+      },
+      "author": {
+        "github": "jaeseok614"
+      },
+      "author_note": null,
+      "license": "MIT",
+      "stack": [
+        "JavaScript"
+      ],
+      "login_required": false,
+      "added": "2026-12-10",
+      "image": {
+        "type": "og",
+        "source_url": "https://raw.githubusercontent.com/jaeseok614/ai-hardware-fit/main/docs/social-preview.png",
+        "credit": "og:image"
+      },
+      "review": {
+        "needed": false,
+        "reason": null
+      },
+      "source": {
+        "channel": "show-gn",
+        "url": "https://news.hada.io/topic?id=32834"
+      }
+    },
+    {
+      "id": "codemaru",
+      "name": "codemaru",
+      "kind": "web",
+      "summary": "GitHub·백준·LeetCode 활동을 티어 카드 SVG로 만들어 프로필 README에 붙이게 해 주는 도구.",
+      "pros": [
+        "GitHub 아이디만 넣으면 카드 미리보기와 Markdown·HTML·GitHub Action 코드가 바로 나옴",
+        "octocat 입력 결과 Silver 33, 별 21.6k, 5개 축 레이더 차트 카드 생성 확인",
+        "테마(default·dark·transparent)·레이아웃·애니메이션 선택 가능"
+      ],
+      "cons": [
+        "octocat 기준 커밋·PR이 0으로 표시됨. 집계 범위는 화면에 설명 없음",
+        "화면 문구 대부분 영어"
+      ],
+      "tags": [
+        "GitHub 프로필 꾸미기",
+        "개발 활동 카드 만들기",
+        "백준 티어 카드"
+      ],
+      "links": {
+        "site": "https://codemaru.bnbong.com/",
+        "repo": "https://github.com/bnbong/codemaru",
+        "package": null
+      },
+      "author": {
+        "github": "bnbong"
+      },
+      "author_note": null,
+      "license": null,
+      "stack": [
+        "Python",
+        "FastAPI"
+      ],
+      "login_required": false,
+      "added": "2026-12-10",
+      "image": {
+        "type": "none",
+        "source_url": null,
+        "credit": null
+      },
+      "review": {
+        "needed": false,
+        "reason": null
+      },
+      "source": {
+        "channel": "show-gn",
+        "url": "https://news.hada.io/topic?id=30452"
+      }
+    },
+    {
+      "id": "ai-cli-commands",
+      "name": "ai-cli-commands",
+      "kind": "web",
+      "summary": "Claude Code·Codex·Antigravity·Copilot CLI 명령어와 인기 스킬·플러그인을 한국어로 정리한 목록.",
+      "pros": [
+        "CLI 4종 명령어(Claude Code 126·Codex 62·Antigravity 69·Copilot 118개)를 한국어 한 줄 설명과 함께 탭으로 나눔",
+        "탭마다 공식 문서 출처 주소 표기",
+        "가입 없이 정적 페이지로 바로 열림"
+      ],
+      "cons": [
+        "검색창 없음. 원하는 명령어는 탭을 넘기거나 브라우저 찾기로 찾아야 함",
+        "공식 문서가 바뀌면 목록 갱신이 늦을 수 있음"
+      ],
+      "tags": [
+        "AI CLI 명령어 찾기",
+        "Claude Code 명령어",
+        "Codex 명령어"
+      ],
+      "links": {
+        "site": "https://wngus457.github.io/ai-cli-commands/",
+        "repo": "https://github.com/wngus457/ai-cli-commands",
+        "package": null
+      },
+      "author": {
+        "github": "wngus457"
+      },
+      "author_note": null,
+      "license": null,
+      "stack": [
+        "JavaScript"
+      ],
+      "login_required": false,
+      "added": "2026-12-10",
+      "image": {
+        "type": "none",
+        "source_url": null,
+        "credit": null
+      },
+      "review": {
+        "needed": false,
+        "reason": null
+      },
+      "source": {
+        "channel": "show-gn",
+        "url": "https://news.hada.io/topic?id=38515"
+      }
+    },
+    {
+      "id": "living-price",
+      "name": "생필품 실제 가격 추이",
+      "kind": "web",
+      "summary": "참가격 공공데이터로 생필품 매장별·유통채널별 실제 판매가 차이와 추이를 보여 주는 사이트.",
+      "pros": [
+        "백설 소면(900g): 269개 매장, 대형마트 평균 3,480원·동네 슈퍼 4,100원(약 18% 비쌈)까지 한 화면 표시",
+        "조사 10회 누적 전국 평균 추이 그래프와 같은 종류 상품 100g당 가격 비교 제공",
+        "첫 화면에 매장 따라 가격 차이 큰 상품·최근 많이 오른 상품 정리"
+      ],
+      "cons": [
+        "검색창 없음. 품목은 분류 목록에서 찾아야 함",
+        "참가격 조사가 2주 간격이라 최신값이 최대 1주가량 늦을 수 있음(사이트 안내)"
+      ],
+      "tags": [
+        "생필품 가격 비교",
+        "마트 가격 비교",
+        "장보기 물가 확인"
+      ],
+      "links": {
+        "site": "https://jangwoo-kim.github.io/",
+        "repo": "https://github.com/jangwoo-kim/jangwoo-kim.github.io",
+        "package": null
+      },
+      "author": {
+        "github": "JangWoo-Kim"
+      },
+      "author_note": null,
+      "license": null,
+      "stack": [
+        "HTML",
+        "JavaScript"
+      ],
+      "login_required": false,
+      "added": "2026-12-10",
+      "image": {
+        "type": "none",
+        "source_url": null,
+        "credit": null
+      },
+      "review": {
+        "needed": true,
+        "reason": "저장소에 생성된 HTML만 있고 데이터 수집·페이지 생성 코드는 없음. 「소스 공개」로 볼지 판단 필요"
+      },
+      "source": {
+        "channel": "show-gn",
+        "url": "https://news.hada.io/topic?id=38293"
+      }
+    },
+    {
+      "id": "mirago",
+      "name": "Mirago",
+      "kind": "web",
+      "summary": "YouTube에 흩어진 AI 드라마를 작품·회차 순서로 모아 YouTube 공식 플레이어로 보여 주는 뷰어.",
+      "pros": [
+        "작품 화면에서 시리즈별 회차 목록·첫화부터/최신화부터 정렬·몰아보기 제공(「굿티처」 76편 확인)",
+        "최근 24시간 새 회차 모음과 장르·채널별 목록 제공",
+        "가입 없이 이용 가능. 찜·시청 기록은 기기 안에만 저장"
+      ],
+      "cons": [
+        "첫 사용 시 안내 항목을 모두 체크해야 시작됨",
+        "모으는 영상이 AI 생성 콘텐츠라 자극적 제목의 작품이 섞여 있음"
+      ],
+      "tags": [
+        "AI 드라마 보기",
+        "유튜브 회차 정리",
+        "숏폼 드라마 모아보기"
+      ],
+      "links": {
+        "site": "https://inhyeuk.github.io/mirago/",
+        "repo": "https://github.com/inhyeuk/mirago",
+        "package": null
+      },
+      "author": {
+        "github": "inhyeuk"
+      },
+      "author_note": null,
+      "license": null,
+      "stack": [
+        "JavaScript",
+        "HTML"
+      ],
+      "login_required": false,
+      "added": "2026-12-10",
+      "image": {
+        "type": "none",
+        "source_url": null,
+        "credit": null
+      },
+      "review": {
+        "needed": true,
+        "reason": "AI 생성 영상 모음(자극적 제목 포함). 「AI 슬롭을 거르는 곳」 취지와 맞는지 운영자 판단 필요"
+      },
+      "source": {
+        "channel": "show-gn",
+        "url": "https://news.hada.io/topic?id=37422"
+      }
     }
   ]
 }
